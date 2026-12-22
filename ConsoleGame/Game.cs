@@ -3,6 +3,7 @@
 internal class Game
 {
     private Map _map = null!;
+    private Player _player = null!;
 
     public Game()
     {
@@ -16,5 +17,6 @@ internal class Game
     private void Init()
     {
         _map = new Map(height: 10, width: 10);
+        _player = new Player();
     }
 }
