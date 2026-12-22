@@ -3,14 +3,19 @@
 internal class Map
 {
     private Cell[,] _cells;
-    private int _height;
-    private int _width;
+    public int Height { get; }
+    public int Width { get; }
 
     public Map(int height, int width)
     {
-        this._height = height;
-        this._width = width;
+        Height = height;
+        Width = width;
 
         _cells = new Cell[height, width];
+    }
+
+    internal Cell GetCell()
+    {
+       
     }
 }
