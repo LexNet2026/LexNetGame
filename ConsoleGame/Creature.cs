@@ -8,7 +8,8 @@ internal abstract class Creature
 
     public Creature(Cell cell, string symbol)
     {
-        Cell = cell;
+        ArgumentException.ThrowIfNullOrWhiteSpace(symbol);
+        Cell = cell ?? throw new ArgumentNullException(nameof(cell));
         Symbol = symbol;
     }
 
