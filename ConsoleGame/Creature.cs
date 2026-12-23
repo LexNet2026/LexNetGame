@@ -1,6 +1,6 @@
 ﻿namespace ConsoleGame;
 
-internal abstract class Creature
+internal abstract class Creature : IDrawable
 {
     public string Symbol { get; }
     public ConsoleColor Color { get; protected set; } = ConsoleColor.Green;
