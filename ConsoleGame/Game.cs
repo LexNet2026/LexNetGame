@@ -49,10 +49,10 @@ internal class Game
             for (int x = 0; x < _map.Width; x++)
             {
                
-                Cell? cell = _map.GetCell(y, x);
-                ArgumentNullException.ThrowIfNull(cell, nameof(cell));
+                IDrawable? drawable = _map.GetCell(y, x);
+                ArgumentNullException.ThrowIfNull(drawable, nameof(drawable));
 
-                IDrawable drawable = cell;
+              //  IDrawable drawable = drawable;
 
                 foreach (Creature creature in _map.Creatures)
                 {
