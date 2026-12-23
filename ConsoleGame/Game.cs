@@ -63,6 +63,7 @@ internal class Game
     private void Init()
     {
         _map = new Map(height: 10, width: 10);
-        _player = new Creature();
+        Cell? playerCell = _map.GetCell(0, 0);
+        _player = new Player(playerCell!);
     }
 }
