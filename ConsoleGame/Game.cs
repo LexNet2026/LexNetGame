@@ -51,7 +51,7 @@ internal class Game
         switch (keyPressed)
         {
             case ConsoleKey.UpArrow:
-                Move(_player.Cell.Y -1, _player.Cell.X);
+                Move(_player.Cell.Position.Y -1, _player.Cell.Position.X);
                 break;
             case ConsoleKey.DownArrow:
                 Move(_player.Cell.Y + 1, _player.Cell.X);

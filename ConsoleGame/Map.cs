@@ -23,7 +23,7 @@ internal class Map
         {
             for (int x = 0; x < Width; x++)
             {
-               _cells[y, x] = new Cell(y, x);
+               _cells[y, x] = new Cell(new Position(y, x));
             }
         }
 
