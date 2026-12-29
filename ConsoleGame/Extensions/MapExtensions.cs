@@ -6,7 +6,7 @@ namespace ConsoleGame.Extensions;
 
 internal static class MapExtensions
 {
-    public static IDrawable CreatureAt(this List<Creature> creatures, Cell cell)
+    public static IDrawable CreatureAt(this IEnumerable<Creature> creatures, Cell cell)
     {
         ArgumentNullException.ThrowIfNull(cell);
         IDrawable result = cell;
@@ -21,5 +21,13 @@ internal static class MapExtensions
         }
 
         return result;
+    }
+
+    public static void Demo<T>(this IEnumerable<T> demos)
+    {
+       foreach (T t in demos)
+        {
+
+        }
     }
 }
