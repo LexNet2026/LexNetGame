@@ -1,4 +1,5 @@
-﻿using System.Diagnostics;
+﻿using ConsoleGame.Extensions;
+using System.Diagnostics;
 using System.Diagnostics.CodeAnalysis;
 
 namespace ConsoleGame;
@@ -25,6 +26,7 @@ internal class Map
                _cells[y, x] = new Cell();
             }
         }
+
     }
 
    // [return: MaybeNull]

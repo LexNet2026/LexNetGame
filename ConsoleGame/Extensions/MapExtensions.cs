@@ -1,0 +1,24 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace ConsoleGame.Extensions;
+
+internal static class MapExtensions
+{
+    public static IDrawable CreatureAt(this List<Creature> creatures, Cell cell)
+    {
+        IDrawable result = cell;
+
+        foreach (Creature creature in creatures)
+        {
+            if (creature.Cell == result)
+            {
+                result = creature;
+                break;
+            }
+        }
+
+        return result;
+    }
+}

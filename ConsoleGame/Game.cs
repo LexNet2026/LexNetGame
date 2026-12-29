@@ -1,4 +1,6 @@
-﻿namespace ConsoleGame;
+﻿using ConsoleGame.Extensions;
+
+namespace ConsoleGame;
 
 internal class Game
 {
@@ -49,20 +51,10 @@ internal class Game
             for (int x = 0; x < _map.Width; x++)
             {
                
-                IDrawable? drawable = _map.GetCell(y, x);
-                ArgumentNullException.ThrowIfNull(drawable, nameof(drawable));
+                Cell? cell = _map.GetCell(y, x);
+                ArgumentNullException.ThrowIfNull(cell, nameof(cell));
 
-              //  IDrawable drawable = drawable;
-
-                foreach (Creature creature in _map.Creatures)
-                {
-                    //Är Players Cell är samma refferens (samma objekt) som drawable (cellen vi försöker rita ut)
-                    //Då skriver vi ut player istället för cellen
-                    if(creature.Cell == drawable)
-                    {
-                        drawable = creature;
-                    }
-                }
+                IDrawable drawable = _map.Creatures.CreatureAt(cell);
 
                 Console.ForegroundColor = drawable.Color;
                 Console.Write(drawable.Symbol);
