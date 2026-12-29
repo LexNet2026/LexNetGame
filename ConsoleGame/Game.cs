@@ -56,6 +56,8 @@ internal class Game
 
                 foreach (Creature creature in _map.Creatures)
                 {
+                    //Är Players Cell är samma refferens (samma objekt) som drawable (cellen vi försöker rita ut)
+                    //Då skriver vi ut player istället för cellen
                     if(creature.Cell == drawable)
                     {
                         drawable = creature;
