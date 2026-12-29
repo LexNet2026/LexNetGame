@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="ConsoleGame/ConsoleGame.csproj" />
+  <Project Path="LimitedList/LimitedList.csproj" />
 </Solution>

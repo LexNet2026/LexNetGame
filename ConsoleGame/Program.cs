@@ -1,4 +1,5 @@
 ﻿using ConsoleGame.Extensions;
+using LimitedList;
 
 namespace ConsoleGame;
 
@@ -8,6 +9,17 @@ internal class Program
     {
         var li = new List<int>();
         var li2 = new List<Creature>();
+        var li3 = new LimitedList<Creature>(5);
+
+        foreach ( var item in li3)
+        {
+            //..
+        }
+
+        foreach ( var item in li2)
+        {
+            //..
+        }
 
         li.Demo();
 
