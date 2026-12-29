@@ -8,6 +8,7 @@ internal static class MapExtensions
 {
     public static IDrawable CreatureAt(this List<Creature> creatures, Cell cell)
     {
+        ArgumentNullException.ThrowIfNull(cell);
         IDrawable result = cell;
 
         foreach (Creature creature in creatures)
