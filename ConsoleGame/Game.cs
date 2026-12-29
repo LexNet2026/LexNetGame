@@ -68,11 +68,6 @@ internal class Game
 
     private void Move(Position movement)
     {
-        //int x = 1;
-        //int y = 1;
-        //int res = x + y;
-
-        //var r = new Position( _player.Cell.Position.X + movement.X, _player.Cell.Position.Y + movement.Y );
         Position newPosition = _player.Cell.Position + movement;
         Cell? newCell = _map.GetCell(newPosition);
         if (newCell is not null) 
