@@ -51,26 +51,32 @@ internal class Game
         switch (keyPressed)
         {
             case ConsoleKey.UpArrow:
-                Move(_player.Cell.Position.Y -1, _player.Cell.Position.X);
+                Move(Direction.North);
                 break;
             case ConsoleKey.DownArrow:
-                Move(_player.Cell.Y + 1, _player.Cell.X);
+                Move(Direction.South);
                 break;
             case ConsoleKey.LeftArrow:
-                Move(_player.Cell.Y, _player.Cell.X - 1);
+                Move(Direction.West);
                 break;
             case ConsoleKey.RightArrow:
-                Move(_player.Cell.Y, _player.Cell.X + 1);
+                Move(Direction.East);
                 break;
            
         }
     }
 
-    private void Move(int y, int x)
+    private void Move(Position movement)
     {
-        Cell? newPosition = _map.GetCell(y, x);
-        if (newPosition is not null) 
-            _player.Cell = newPosition;
+        //int x = 1;
+        //int y = 1;
+        //int res = x + y;
+
+        //var r = new Position( _player.Cell.Position.X + movement.X, _player.Cell.Position.Y + movement.Y );
+        Position newPosition = _player.Cell.Position + movement;
+        Cell? newCell = _map.GetCell(newPosition);
+        if (newCell is not null) 
+            _player.Cell = newCell;
 
     }
 
