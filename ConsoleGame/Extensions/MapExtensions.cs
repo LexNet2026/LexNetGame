@@ -1,4 +1,7 @@
-﻿using System;
+﻿using ConsoleGame.Abstractions;
+using ConsoleGame.Characters;
+using ConsoleGame.GameWorld;
+using System;
 using System.Collections.Generic;
 using System.Text;
 

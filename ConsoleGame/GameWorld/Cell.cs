@@ -1,4 +1,6 @@
-﻿namespace ConsoleGame;
+﻿using ConsoleGame.Abstractions;
+
+namespace ConsoleGame.GameWorld;
 
 internal class Cell : IDrawable
 {

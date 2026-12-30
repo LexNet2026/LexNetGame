@@ -1,4 +1,7 @@
-﻿using ConsoleGame.Extensions;
+﻿using ConsoleGame.Abstractions;
+using ConsoleGame.Characters;
+using ConsoleGame.Extensions;
+using ConsoleGame.GameWorld;
 using ConsoleGame.UI;
 
 namespace ConsoleGame;

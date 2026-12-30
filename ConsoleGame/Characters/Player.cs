@@ -1,4 +1,6 @@
-﻿namespace ConsoleGame;
+﻿using ConsoleGame.GameWorld;
+
+namespace ConsoleGame.Characters;
 
 internal class Player : Creature
 {

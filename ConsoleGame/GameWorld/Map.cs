@@ -1,8 +1,9 @@
-﻿using ConsoleGame.Extensions;
+﻿using ConsoleGame.Characters;
+using ConsoleGame.Extensions;
 using System.Diagnostics;
 using System.Diagnostics.CodeAnalysis;
 
-namespace ConsoleGame;
+namespace ConsoleGame.GameWorld;
 
 internal class Map
 {

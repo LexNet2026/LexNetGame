@@ -1,6 +1,8 @@
-﻿using System.Diagnostics.CodeAnalysis;
+﻿using ConsoleGame.Abstractions;
+using ConsoleGame.GameWorld;
+using System.Diagnostics.CodeAnalysis;
 
-namespace ConsoleGame;
+namespace ConsoleGame.Characters;
 
 internal abstract class Creature : IDrawable
 {

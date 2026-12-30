@@ -1,4 +1,4 @@
-﻿namespace ConsoleGame;
+﻿namespace ConsoleGame.Abstractions;
 
 internal interface IDrawable
 {
