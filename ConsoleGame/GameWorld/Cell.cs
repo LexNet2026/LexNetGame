@@ -8,6 +8,8 @@ internal class Cell : IDrawable
     public ConsoleColor Color { get; }
     public Position Position { get; }
 
+    public List<Item> Items { get; } = [];
+
     public Cell(Position position)
     {
         Color = ConsoleColor.Red;

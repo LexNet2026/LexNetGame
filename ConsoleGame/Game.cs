@@ -80,33 +80,24 @@ internal class Game
 
     private void DrawMap()
     {
-        Console.Clear();
 
-        for (int y = 0; y < _map.Height; y++)
-        {
-            for (int x = 0; x < _map.Width; x++)
-            {
-               
-                Cell? cell = _map.GetCell(y, x);
-                ArgumentNullException.ThrowIfNull(cell, nameof(cell));
+        ConsoleUI.Draw(_map);
 
-                IDrawable drawable = _map.Creatures.CreatureAt(cell);
-
-                Console.ForegroundColor = drawable.Color;
-                Console.Write(drawable.Symbol);
-            }
-
-            Console.WriteLine();
-        }
-
-        Console.ResetColor();
+       
     }
 
     private void Init()
     {
+        //ToDo: Read from config
         _map = new Map(height: 10, width: 10);
         Cell? playerCell = _map.GetCell(0, 0);
         _player = new Player(playerCell!);
         _map.Creatures.Add(_player);
+
+        //ToDo: Random placement
+        _map.GetCell(2, 6)?.Items.Add(Item.Coin());
+        _map.GetCell(2, 6)?.Items.Add(Item.Stone());
+        _map.GetCell(5, 2)?.Items.Add(Item.Coin());
+        _map.GetCell(4, 4)?.Items.Add(Item.Stone());
     }
 }
