@@ -1,4 +1,5 @@
-﻿using ConsoleGame.Extensions;
+﻿using ConsoleGame.Characters;
+using ConsoleGame.Extensions;
 using LimitedList;
 using System.Collections;
 
@@ -12,7 +13,9 @@ internal class Program
        // var li2 = new List<Creature>();
        // var li3 = new LimitedList<Creature>(5);
 
-       //// ILimitedList<Player> li4 = new LimitedList<Creature>(5);
+       IEnumerable<Creature> li4 = new LimitedList<Creature>(5);
+        var res = li4.FirstOrDefault();
+       // li4.
 
        // //IEnumerable li5 = li4;
        // //li5.GetEnumerator();
