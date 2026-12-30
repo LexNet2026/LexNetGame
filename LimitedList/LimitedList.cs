@@ -2,7 +2,7 @@
 
 namespace LimitedList;
 
-public class LimitedList<T> : IEnumerable<T>
+public class LimitedList<T> : IEnumerable<T>, ILimitedList<T>
 {
     private readonly List<T> _list;
     private readonly int _capacity;
@@ -24,7 +24,7 @@ public class LimitedList<T> : IEnumerable<T>
 
     public IEnumerator<T> GetEnumerator()
     {
-       foreach (T item in _list)
+        foreach (T item in _list)
         {
             //..
             //..
@@ -34,5 +34,5 @@ public class LimitedList<T> : IEnumerable<T>
     }
 
     IEnumerator IEnumerable.GetEnumerator() => GetEnumerator();
-   
+
 }
